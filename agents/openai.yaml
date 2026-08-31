@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learn UI Design Engineering"
+  short_description: "Build interfaces that feel responsive and intentional"
+  default_prompt: "Use $learn-ui-design-engineering to audit and refine this interface for interaction quality, motion, accessibility, performance, and craft."
