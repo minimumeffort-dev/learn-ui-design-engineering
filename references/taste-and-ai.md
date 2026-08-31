@@ -70,6 +70,12 @@ Example:
 
 Avoid rules that only encode one screenshot or personal preference. A rule should improve decisions in more than one instance without erasing product context.
 
+## Give repeated failures names
+
+When the same generated-design failure recurs, name it with an observable definition. A shared name such as card confetti, orphan rail, alignment drift, or effect substitution helps reviewers point to a relationship instead of repeating a vague aesthetic complaint.
+
+Do not promote a name into guidance after one disliked result. Confirm the pattern across comparable work, state why it harms the product, and place the correction in the narrowest durable layer. Read [brand-context-and-evaluation.md](brand-context-and-evaluation.md) when the team needs a repeatable brand context or evaluation loop.
+
 ## AI needs a validation loop
 
 Fast generation makes review more important, not less.
@@ -79,5 +85,6 @@ Fast generation makes review more important, not less.
 - Test generated interactions under repetition, interruption, content extremes, and accessibility settings.
 - Keep the person with product and domain context responsible for the final choice.
 - Use specialized reviews for motion, accessibility, performance, and copy when the risk warrants them.
+- Preserve fixed prompts, inputs, viewports, and first attempts when evaluating a guidance change. Compare matched outputs rather than judging a polished reroll against a rough baseline.
 
 The skill amplifies domain expertise; it does not replace learning the product, platform, or audience.
