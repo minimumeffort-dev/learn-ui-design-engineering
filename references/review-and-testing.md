@@ -77,6 +77,19 @@ Choose relevant rows; do not run a ceremonial checklist with no connection to th
 | Performance | input latency, frames during gesture, layout shift, style recalculation |
 | Resilience | delayed JavaScript, unsupported enhancement, refresh, history navigation |
 
+## Evaluate reusable design guidance
+
+When the deliverable includes a design context, agent rule, or reusable visual primitive, test the guidance as a system rather than proofreading its prose.
+
+1. Freeze a realistic prompt, inputs, viewport, theme, model configuration, and rubric.
+2. Save the first baseline without the proposed change.
+3. Generate a matched first attempt with the change; do not reroll either side unless the harness failed.
+4. Use deterministic checks for mechanical failures and blind human comparison for hierarchy, composition, legibility, and product fit when practical.
+5. Rerun the affected scenario after narrow edits and a broader set at milestones.
+6. Track whether the targeted complaint becomes less frequent without introducing regressions elsewhere.
+
+Keep the prompt, fixtures, configuration, guidance version, screenshots, check results, and reviewer feedback together. Passing a known-failure check does not establish overall design quality. Read [brand-context-and-evaluation.md](brand-context-and-evaluation.md) for scenario design, placement of corrections, and holdout guidance.
+
 ## Component acceptance examples
 
 ### Gesture

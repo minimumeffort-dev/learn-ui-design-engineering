@@ -1,9 +1,9 @@
 ---
 name: learn-ui-design-engineering
-description: Design, implement, refine, or audit interactive web interfaces using the design-engineering principles synthesized from Learn UI. Use for UI work involving gestures, motion, responsive feedback, spatial behavior, component craft, focus, keyboard access, themes, performance, reduced motion, explorable explanations, canvases, or taste review. Do not use for backend-only work or purely static brand work with no interface behavior.
+description: Design, implement, refine, or audit web interfaces and on-brand pages using design-engineering principles synthesized from Learn UI. Use for interaction, motion, responsive feedback, spatial behavior, component craft, accessibility, themes, performance, explorable explanations, brand-context translation, generated-UI review, or repeatable design evaluation. Do not use for backend-only work or standalone brand-strategy work with no interface deliverable.
 metadata:
   source: "https://learn-ui.com/"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Learn UI Design Engineering
@@ -21,6 +21,7 @@ Load only the references needed for the current work:
 - Read [references/components.md](references/components.md) for toasts, drawers or sheets, command menus, dialogs, theme switching, or related primitives.
 - Read [references/craft-accessibility-performance.md](references/craft-accessibility-performance.md) for implementation, semantic HTML, typography, layout, accessibility, progressive enhancement, reduced motion, or performance.
 - Read [references/taste-and-ai.md](references/taste-and-ai.md) for aesthetic direction, generated UI, novelty, design-system rules, or judgement training.
+- Read [references/brand-context-and-evaluation.md](references/brand-context-and-evaluation.md) for landing pages, reports, generated page systems, brand translation, design context files, recurring visual feedback, or matched design evaluations.
 - Read [references/explanations-and-canvases.md](references/explanations-and-canvases.md) for interactive articles, data explanations, whiteboards, editors, drawing surfaces, zooming, panning, or tools for thought.
 - Read [references/review-and-testing.md](references/review-and-testing.md) for audits, implementation verification, or acceptance criteria.
 - Read [references/example-patterns.md](references/example-patterns.md) when a concrete Learn UI example would clarify a decision.
@@ -30,7 +31,8 @@ Load only the references needed for the current work:
 
 1. Inspect the real context before proposing changes.
    - Read repository instructions and the relevant framework documentation.
-   - Find existing tokens, primitives, interaction patterns, and accessibility conventions.
+   - Find existing design or brand guidance, tokens, primitives, shipped examples, interaction patterns, and accessibility conventions.
+   - Treat prose guidance, reusable mechanics, and observed shipped work as different evidence. Do not reconstruct a brand from adjectives alone when stronger evidence exists.
    - Run or inspect the interface when tools allow. Do not infer behavior from a static screenshot alone.
 
 2. Name the outcome and invariant.
@@ -57,6 +59,7 @@ Load only the references needed for the current work:
    - Start with existing product tokens and platform conventions.
    - Treat timing tables and numeric values in the references as starting ranges, not universal laws.
    - Record whether a number comes from a source, the product, a measurement, or an illustrative choice.
+   - Put accepted corrections in the narrowest durable layer: judgement in guidance, repeated mechanics in tokens or primitives, mechanical failures in deterministic checks, and harness failures in test tooling.
 
 7. Verify behavior, not just appearance.
    - Test keyboard, pointer, touch where relevant, rapid toggling, cancellation, reduced motion, zoom, theme initialization, content extremes, and at least one constrained viewport.

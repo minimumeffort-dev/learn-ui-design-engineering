@@ -17,6 +17,16 @@ The site states that every page is available as Markdown by appending `.md` or s
 
 This synthesis was reviewed against the live site, all nine main chapters, the appendices and developer page, 94 figure/code examples, and 26 operable figures on 2026-08-31. Treat that date as provenance, not a guarantee that the site will remain unchanged.
 
+## Supplementary method source
+
+The brand-context and evaluation workflow also draws on Vercel's public description of how it developed and evaluates `design.md`:
+
+- Article: [How our agents build on-brand pages with design.md](https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md)
+- Public guidance file: [Vercel design.md](https://vercel.com/design.md)
+- Documented primitive stylesheet: [Vercel brand CSS](https://vercel.com/geist/vercel-brand.css)
+
+These sources were reviewed on 2026-09-01. The skill transfers the separation of design judgement, reusable mechanics, deterministic checks, and evaluation harnesses. It does not import Vercel's brand, composition rules, class names, or visual prohibitions as universal guidance.
+
 ## Topic routes
 
 ### Start and mental model

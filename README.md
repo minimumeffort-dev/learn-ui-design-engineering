@@ -11,6 +11,7 @@ The skill is an original, agent-oriented synthesis of [Learn UI](https://learn-u
 - toasts, drawers, command menus, dialogs, and theme initialization;
 - semantic HTML, progressive enhancement, focus, hit areas, screen-reader feedback, typography, layout stability, and performance;
 - taste training, novelty budgets, generated-UI review, and product-specific design rules;
+- brand-context translation, reader-first page composition, named failure patterns, and matched design evaluations;
 - explorable explanations, observable models, canvases, drawing geometry, and tools for thought;
 - a behavior-first audit and verification method.
 
@@ -30,6 +31,7 @@ learn-ui-design-engineering/
     ├── components.md
     ├── craft-accessibility-performance.md
     ├── taste-and-ai.md
+    ├── brand-context-and-evaluation.md
     ├── explanations-and-canvases.md
     ├── review-and-testing.md
     ├── example-patterns.md
@@ -252,6 +254,12 @@ Use learn-ui-design-engineering to audit the checkout drawer. Rank findings by u
 Use learn-ui-design-engineering to build a nested command menu with stable layout, keyboard navigation, Backspace/Escape page traversal, visible breadcrumbs, and no entrance animation on the shortcut path. Reuse the existing design system and test rapid repeated use.
 ```
 
+### On-brand page system
+
+```text
+Use learn-ui-design-engineering to refine this landing page from the product's existing brand guidance, tokens, primitives, and shipped examples. Frame the reader's job first, name recurring generated-design failures, keep reusable mechanics in the design system, and verify the change with a fixed desktop and mobile comparison.
+```
+
 ### Motion refinement
 
 ```text
@@ -295,6 +303,8 @@ When Learn UI changes:
 4. Update the smallest affected reference.
 5. Increment `metadata.version` in `SKILL.md` for a material behavioral change.
 6. Re-run format validation and the sample prompts above.
+
+When recurring product feedback changes the generated-page guidance, keep the same discipline: preserve a matched baseline, encode the accepted correction in the narrowest durable layer, increment the version for material behavioral changes, and rerun affected plus holdout scenarios.
 
 Do not vendor `llms-full.txt` into the skill. It is large, duplicates the source, and defeats progressive disclosure.
 
